@@ -1,0 +1,1 @@
+MAKEFLAGS="-j4" colcon build --packages-select lightning
